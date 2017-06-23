@@ -29,3 +29,7 @@ React Router 4
 
 # Conventions
 Factories should be used to generate seed data which can than be hooked into django management commands and tests later on.
+
+When developing new components just mock data in the component
+
+
