@@ -1,23 +1,5 @@
 Welcome to the reango wiki!
 
-
-# Directory Layout
-
-## Client
-Both of these directories are configured in webpack to resolve so that you can avoid deep imports eg '../../modules'
-
-#### components
-Try to keep reusable components here. 
-
-#### modules
-These will often match the app folder in the django server directory.
-
-### routes
-Here you will configure routes and their respective components, I've attempted to try to replicate the original relay react router index, childRoutes etc.
-
-### Server
-app
-
 # Libraries
 ## Client
 React
