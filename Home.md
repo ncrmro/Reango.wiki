@@ -36,10 +36,19 @@ Should be stateless and work off state of parent components input object stored 
 When developing new components just mock data in the component
 
 # Url parameter driven data
-The idea here being that urls can be sharable and boomarked.
+The idea here being that urls can be sharable and bookmarked.
 
 Components should initially be set to have loading state. Once the component mounts it should then perform relay related data fetching based on url parameters.
 
 Lists, filters etc
 
 Active tab and steppers
+
+# IDE (Pycharm)
+
+Client and server should be set as sources
+
+Javascript Code Style
+Punctiontion
+
+No trailing semicolons or commas
