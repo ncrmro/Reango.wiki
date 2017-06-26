@@ -9,9 +9,6 @@ Djangos built in test utils are used extensively to unit test the graphql endpoi
 Browser/Selenium testing is also provided by the built in django commands. 
 See testing page for more
 
-The point being if you stick to this standard writing selenium tests is a breeze.
-
-
 # Styled form components 
 Should be stateless and work off state of parent components input object stored in the parent objects state
 
