@@ -28,15 +28,6 @@ Lists, filters etc
 
 Active tab and steppers
 
-# IDE (Pycharm)
-
-Client and server should be set as sources
-
-## Javascript Code Style
-Punctiontion
-
-No trailing semicolons or commas
-
 # Production Notes
 ## Client
 Chunks
