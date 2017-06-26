@@ -7,16 +7,7 @@ When working on the client side, it's a good idea to mock the Relay data structu
 Djangos built in test utils are used extensively to unit test the graphql endpoint. We mock a logged in users jwt token and perform the various mutations and queries needed.
 
 Browser/Selenium testing is also provided by the built in django commands. 
-The workflow as follows
-Use reango test helpers to set up a logged in selenium user sitting on the home page.
-
-Every html component involved in the test should have a css class name using [BEM](http://getbem.com/introduction/), which essentially is a class name with an action or state associated with it like 
-* button_signin-link 
-* button_submit-form
-or with variable substitution 
-```js
-`pollRadioButton_select-answer-${choice.name}`
-```
+See testing page for more
 
 The point being if you stick to this standard writing selenium tests is a breeze.
 
