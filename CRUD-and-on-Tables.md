@@ -1,3 +1,7 @@
+## Relay argument Definition Defaults
+So relay can build static queries
+first: 0
+after: 0
 
 ```graphql
 export default createRefetchContainer(PollsList, {
@@ -30,13 +34,10 @@ export default createRefetchContainer(PollsList, {
 );
 ```
 
-## Relay argument Definition Defaults
-So relay can build static queries
-first: 0
-after: 0
 
-## Initial Variables & Refetch Variables
-Once the React component is finished mounting it will by default have isLoading: True in the state. It will then refetch with initial variables to specify.
+
+## Initial Variables 
+Once the React component is finished mounting it will by default have isLoading: True in the state. It will then refetch with initial variables you specify.
 first: 10
 after: 0
 
@@ -59,5 +60,9 @@ class Component extends React.Component {
     this.props.relay.refetch(this.state.variables, null, this.onLoadCallBack())
   }
 ```
-## Url Path and Params
+
+
+## Refetch Variables Url Path and Params
+Once a user change one of the defaults routers url should update
+
 reango.com/polls/?first=10?after=0
