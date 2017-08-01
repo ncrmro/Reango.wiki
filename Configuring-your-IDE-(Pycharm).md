@@ -16,6 +16,6 @@ No trailing semicolons or commas
 ## Javascript
 Javascript language Flow
 
-Flow executable ...
+# Flow executable ...
 Type checking
 Navigation, code completion, and type hinting
